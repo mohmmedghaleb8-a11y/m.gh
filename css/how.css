@@ -1,0 +1,89 @@
+  body{
+    padding: 0;
+    margin: 0;
+    background-color:aliceblue;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: 85px 34px 530px 70px;
+    grid-template-areas:    " heed heed heed heed "
+                            "list list list list "
+                              " im im im im "
+                        " foot foot foot foot ";
+}
+header{
+    grid-area: heed;
+ 
+    background-color: rgba(44, 72, 107, 0.86);
+    text-align: center;
+}
+header a:hover{ 
+color: black;
+ font-size: larger;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ background-color: #4f89cf;
+}
+ header  a{
+    color: black;
+    position:absolute;
+    top: 30px;
+    right: 50px;
+    text-decoration: none;
+}
+header a{border-color: black ;
+border-style:outset;
+border-radius: 50%;
+padding: 10px;
+}     
+nav{
+ 
+  grid-area: list;
+    background-color: rgba(44, 72, 107, 0.86)
+}
+ nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    text-decoration:none ;
+ }
+ nav a{ 
+    text-decoration: none;
+    color: rgb(0, 0, 0)}
+ nav a:hover{
+    font-size: larger;
+    text-decoration: underline;
+ }
+ section{
+    grid-area: im;
+    background-color:aliceblue;
+ }
+ section p{
+   text-align: center;
+ }
+.carousel-container {
+  width: 80%;      
+  max-width: 900px;    
+  margin: 0 auto;     
+}
+
+.carousel img {
+  height: 400px;
+  object-fit:cover;
+  border-radius: 8px;
+  margin: 2px;
+}
+
+  
+ footer{
+grid-area: foot;
+  background-color:rgb(35 55 82 / 86%);
+    text-align: center;
+    text-decoration: double;
+    padding:10px 0;  
+    margin: 0;   
+ }
+ .footere{
+   color: rgba(8, 11, 10, 0.86);
+ }

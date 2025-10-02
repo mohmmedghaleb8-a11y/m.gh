@@ -1,0 +1,113 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color:aliceblue;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: 85px 34px 530px 70px;
+    grid-template-areas:    " heed heed heed heed "
+                            "list list list list "
+                              " im im im im "
+                        " foot foot foot foot ";
+}
+header{
+    grid-area: heed;
+   
+    background-color: rgba(44, 72, 107, 0.86);
+    text-align: center;
+}
+header a:hover{ 
+color: black;
+ font-size: larger;
+ background-color: #4f89cf;
+}
+ header  a{
+    color: black;
+    position:absolute;
+    top: 30px;
+    right: 50px;
+    text-decoration: none;
+}
+header a{border-color: black ;
+border-style:outset;
+border-radius: 50%;
+padding: 10px;
+}     
+nav{
+    grid-area: list;
+    
+    background-color: rgba(44, 72, 107, 0.86);}
+ nav ul{
+
+  list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    text-decoration:none ;
+ }
+ nav a{ 
+    text-decoration: none;
+    color: rgb(0, 0, 0)}
+ nav a:hover{
+    font-size: larger;
+    text-decoration: underline;
+ }
+ section{
+    grid-area: im;
+    background-color:aliceblue;
+ }
+  section h1{
+   text-align: center;
+    background-color: #386192;
+    border: black;
+    border-radius: 50%;
+    border-style: solid;
+    box-shadow: 10px 10px 11px 6px black;
+} 
+section h2{
+   text-align: center;
+   margin-top: 45px;
+   text-shadow:1px 2px 2px black; ;
+}
+ section IMG:hover{
+   transform: scale(1.2);
+ }
+ .discounts{
+   display: flex;
+   justify-content:center;
+   margin: -80px  5px;
+   padding: 0;
+ }
+  .discounts img{
+   max-width: 100%;
+   height: 180px;
+   width: 100%;
+ }
+ .discount{
+   background-color: #476c9a;
+   text-align: center;
+   padding: 0;
+       width: 210px;
+    margin: 102px 30px;
+}
+ 
+
+ section button{
+   background-color: rgb(61 134 234 / 86%);
+ }
+ section button:hover{
+   color: aqua;
+   background-color: black;
+ }
+ footer{
+grid-area: foot;
+  
+    background-color: rgba(44, 72, 107, 0.86);
+    text-align: center;
+    text-decoration: double;
+    padding:10px 0;  
+    margin: 0;   
+ }
+ 

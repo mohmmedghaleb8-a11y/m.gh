@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قسم الملابس - متجر الأناقة</title>
+  <link rel="stylesheet" href="css/styleclothes.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+</head>
+<body>
+  <header>
+    <h1 dir="rtl">متجر الأناقة</h1>
+    <a href="واجهة المستخدم.html">log in</a>
+    <hr color="black" width="100%" size="4px">
+  </header>
+
+  <nav>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="CLOTHES.HTML">Clothes</a></li>
+      <li><a href="SHOSE.html">Shose</a></li>
+      <li><a href="how we are.html">Who we are</a></li>
+      <li><a href="contact us.html">Contact us</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h1>مرحباً بكم في متجري الإلكتروني</h1>
+    <h2>قسم الملابس</h2>
+
+    <div class="clothess">
+      <div class="clothes">
+        <img src="image/6.jpg" alt="1">
+        <h3>قميص</h3>
+        <p>13$</p>
+        <button type="submit">شراء</button>
+      </div>
+
+      <div class="clothes">
+        <img src="image/7.jpg" alt="2">
+        <h3>طقم صيفي</h3>
+        <p>17$</p>
+        <button type="submit">شراء</button>
+      </div>
+
+      <div class="clothes">
+        <img src="image/8.jpg" alt="3">
+        <h3>تيشرت</h3>
+        <p>7$</p>
+        <button type="submit">شراء</button>
+      </div>
+
+      <div class="clothes">
+        <img src="image/9.jpg" alt="4">
+        <h3>بنطلون</h3>
+        <p>6$</p>
+        <button type="submit">شراء</button>
+      </div>
+
+      <div class="clothes">
+        <img src="image/10.jpg" alt="5">
+        <h3>طقم رجالي</h3>
+        <p>110$</p>
+        <button type="submit">شراء</button>
+      </div>
+
+      <div class="clothes">
+        <img src="image/11.jpg" alt="6">
+        <h3>طقم رسمي</h3>
+        <p>170$</p>
+        <button type="submit">شراء</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p class="footere">&copy; متجر الأناقة 2025</p>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+  <script>
+    toastr.options = {
+      "closeButton": true,
+      "progressBar": true,
+      "positionClass": "toast-top-center",
+      "timeOut": "3000"
+    };
+    document.querySelectorAll('.clothes').forEach(cloth => {
+      const productName = cloth.querySelector('h3').textContent;
+      const button = cloth.querySelector('button');
+
+      button.addEventListener('click', function () {
+        toastr.success(`✅ تم طلب : ${productName}`);
+      });
+    });
+  </script>
+</body>
+</html>
